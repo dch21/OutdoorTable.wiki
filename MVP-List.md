@@ -11,18 +11,21 @@ OutdoorTable, an Open Table clone, is a web application that allows users to mak
 
    * Create restaurant view pages using information in Postgres database. 
    * Incorporate Google Maps API to show location of the restaurant. 
-   * Users can search for restaurants based on cuisine, name, price range, location. 
+   * Users can search for restaurants based on cuisine, name, price range, and location. 
 
 4. Reservations (09/27/2020, 2 days)
 
    * Logged in users can make, cancel, or change reservations. 
    * Keep track of reservations using information in Postgres database. 
 
-5. Ratings/reviews (09/27/2020, 2 days)
+5. Ratings/reviews (09/29/2020, 2 days)
 
    * Users can post a review and give ratings after their dining experience.
-   * This information is incorporated into teach restaurant's view page. 
+   * This information is incorporated into each restaurant's view page. 
 
-6. Favorites (09/27/2020, 2 days)
+6. Favorites (10/01/2020, 2 days)
 
-7. Production README (09/27/2020, 2 days)
+   * Users can save restaurants. They will appear in their user dashboard.
+   * Restaurant page indicates whether the restaurant has been saved. 
+
+7. Production README (10/02/2020, 1 day)
