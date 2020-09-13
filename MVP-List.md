@@ -3,9 +3,9 @@ OutdoorTable, an Open Table clone, is a web application that allows users to mak
 1. Hosting on Heroku (09/21/2020)
 2. New account creation, login, and guest/demo login (09/23/2020, 2 days)
 
-* Users can sign up, sign in, log out.
-* Users can use a demo login to try the site.
-* Users can't use certain features (making reservations, saving favorites, giving ratings) without logging in.
+   * Users can sign up, sign in, log out.
+   * Users can use a demo login to try the site.
+   * Users can't use certain features (making reservations, saving favorites, giving ratings) without logging in.
 
 3. Create and search restaurants (09/25/2020, 2 days)
 
