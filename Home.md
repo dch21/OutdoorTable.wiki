@@ -2,6 +2,6 @@ Welcome to the OutdoorTable wiki!
 
 Outdoor Table Live
 
-* MVP List
-* Schema
+* [MVP List](https://github.com/dch21/OutdoorTable/wiki/MVP-List)
+* [Schema](https://github.com/dch21/OutdoorTable/wiki/Schema)
 
