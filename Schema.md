@@ -55,6 +55,9 @@
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
+* index on restaurant_id, references _restaurants_ 
+* index on reviewer_id, references _users_ 
+
 ## reservations
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
@@ -69,6 +72,9 @@
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
+* index on restaurant_id, references _restaurants_ 
+* index on user_id, references _users_ 
+
 ## favorites
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
@@ -77,6 +83,9 @@
 | user_id         | integer   | not null, indexed, foreign key |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
+
+* index on restaurant_id, references _restaurants_ 
+* index on user_id, references _users_ 
 
 ## menu
 | column name     | data type | details                        |
@@ -88,3 +97,5 @@
 | restaurant_id   | integer   | not null, indexed, foreign key |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
+
+* index on restaurant_id, references _restaurants_ 
