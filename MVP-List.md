@@ -19,9 +19,10 @@ OutdoorTable, an Open Table clone, is a web application that allows users to mak
    * Keep track of reservations using information in Postgres database. 
 
 5. Ratings/reviews (09/27/2020, 2 days)
+
    * Users can post a review and give ratings after their dining experience.
    * This information is incorporated into teach restaurant's view page. 
 
 6. Favorites (09/27/2020, 2 days)
 
-6. Production README (09/27/2020, 2 days)
+7. Production README (09/27/2020, 2 days)
