@@ -9,14 +9,14 @@ OutdoorTable, an Open Table clone, is a web application that allows users to mak
 
 3. Create and search restaurants (09/25/2020, 2 days)
 
-*Create restaurant view pages using information in Postgres database. 
-*Incorporate Google Maps API to show location of the restaurant. 
-*Users can search for restaurants based on cuisine, name, price range, location. 
+   * Create restaurant view pages using information in Postgres database. 
+   * Incorporate Google Maps API to show location of the restaurant. 
+   * Users can search for restaurants based on cuisine, name, price range, location. 
 
 4. Reservations (09/27/2020, 2 days)
 
-*Logged in users can make, cancel, or change reservations. 
-*Keep track of reservations using information in Postgres database. 
+   * Logged in users can make, cancel, or change reservations. 
+   * Keep track of reservations using information in Postgres database. 
 
 5. Reservations (09/27/2020, 2 days)
 
