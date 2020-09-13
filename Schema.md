@@ -14,6 +14,10 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+* index on email, unique: true
+* index on phone_num
+* index on session_token, unique: true
+
 ## restaurants 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -33,6 +37,9 @@
 | capacity.      | integer   | not null              |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
+
+* index on name
+* index on phone_num
 
 ## reviews
 | column name     | data type | details                        |
