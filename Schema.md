@@ -13,3 +13,23 @@
 | session_token   | string    | not null, unique, indexed |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
+## restaurants 
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| name           | string    | not null, indexed     |
+| description    | text      | not null              |
+| hours          | string    | not null              |
+| dining_style   | string    | not null              |
+| payment        | string    | not null              |
+| public_transit | string    | not null              |
+| dress_code     | string    | not null              |
+| address        | text      | not null              |
+| phone_num      | string    | not null              |
+| neighborhood   | string    | not null              |
+| cuisine        | string    | not null              |
+| price_range    | string    | not null              |
+| capacity.      | integer   | not null              |
+| created_at     | datetime  | not null              |
+| updated_at     | datetime  | not null              |
