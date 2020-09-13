@@ -26,10 +26,38 @@
 | public_transit | string    | not null              |
 | dress_code     | string    | not null              |
 | address        | text      | not null              |
-| phone_num      | string    | not null              |
+| phone_num      | string    | not null, indexed     |
 | neighborhood   | string    | not null              |
 | cuisine        | string    | not null              |
 | price_range    | string    | not null              |
 | capacity.      | integer   | not null              |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
+
+## reviews
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| id              | integer   | not null, primary key          |
+| review          | text      | not null                       |
+| food_rating     | integer   | not null                       |
+| service_rating  | integer   | not null                       |
+| ambience_rating | integer   | not null                       |
+| overall_rating  | integer   | not null                       |
+| restaurant_id   | integer   | not null, indexed, foreign key |
+| reviewer_id     | integer   | not null, indexed, foreign key |
+| created_at      | datetime  | not null                       |
+| updated_at      | datetime  | not null                       |
+
+## reservations
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| id              | integer   | not null, primary key          |
+| date            | text      | not null                       |
+| time            | time      | not null                       |
+| duration        | integer   | not null                       |
+| notes           | text      | not null                       |
+| party_size      | integer   | not null                       |
+| restaurant_id   | integer   | not null, indexed, foreign key |
+| user_id         | integer   | not null, indexed, foreign key |
+| created_at      | datetime  | not null                       |
+| updated_at      | datetime  | not null                       |
