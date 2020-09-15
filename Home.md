@@ -4,4 +4,5 @@ Outdoor Table Live
 
 * [MVP List](https://github.com/dch21/OutdoorTable/wiki/MVP-List)
 * [Schema](https://github.com/dch21/OutdoorTable/wiki/Schema)
+* [Sample State](https://github.com/dch21/OutdoorTable/wiki/Sample-State)
 
