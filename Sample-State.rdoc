@@ -11,7 +11,7 @@
         address: "123 Fake St",
         phone_number: "555-555-5555",
         diningStyle: "fast food",
-        payment: ["AMEX," "Discover," "MasterCard," "Visa"],
+        payment: ["AMEX," "Discover", "MasterCard", "Visa"],
         priceRange: "Under $10",
         diningStyle: "fast food",
         cuisine: "Mexican-American",
