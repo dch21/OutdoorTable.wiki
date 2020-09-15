@@ -55,14 +55,14 @@
         user_id: 1,
         restaurant_id: 1
       }
-    }
+    },
    favorites: {
       3: {
         id: 3,
         user_id: 1,
         restaurant_id: 1
       }
-    }
+    },
    menu: {
       4: {
         id: 4,
