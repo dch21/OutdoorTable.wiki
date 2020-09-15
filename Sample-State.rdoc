@@ -68,21 +68,21 @@
         id: 4,
         dish: "soft shell taco",
         description: "ground beef, shredded cheese, soft shell tortilla",
-        price: 0.99
+        price: 0.99,
         restaurant_id: 1
       }
       5: {
         id: 5,
         dish: "hard shell taco",
         description: "ground beef, shredded cheese, hard shell",
-        price: 0.99
+        price: 0.99,
         restaurant_id: 1
       }
       6: {
         id: 6,
         dish: "Doritos shell taco",
         description: "ground beef, shredded cheese, Doritos tortilla",
-        price: 1.99
+        price: 1.99,
         restaurant_id: 1
       }
     }
@@ -94,6 +94,6 @@
     login: ["Incorrect username/password combination"],
     reservation: ["Must include time of reservation", "Must indicate party size"]
   },
-  session: { currentUserId: 11 }
+  session: { currentUserId: 1 }
 }
 ```
