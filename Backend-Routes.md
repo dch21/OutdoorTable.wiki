@@ -23,6 +23,14 @@
      GET /api/restaurants- gets an index of all the restaurants (can be filtered by data or params)                                                              
      GET /api/restaurants/:id- show page for a particular restaurant    
 
+### reservations                                                       
+
+    GET /api/users/:id/reservations - returns all reservations for restaurant indicated by wildcard
+    GET /api/reservations/new - get new reservations form 
+    POST /api/reservations - creates a reservation
+    PATCH /api/reservations/:id - edit a reservation
+    DELETE /api/reservations/:id - remove a reservation
+
 ### reviews                                                       
 
     GET /api/restaurants/:id/reviews - returns all reviews for restaurant indicated by wildcard
@@ -37,6 +45,13 @@
     GET /api/favorites/new - get new favorite form 
     POST /api/favorites - creates a favorite 
     DELETE /api/favorites/:id - remove a favorite (PATCH not needed since you can't edit something that is designated as favorite.)
+
+### menu                                                       
+
+    GET /api/restaurants/:id/menus - returns all menu items for restaurant indicated by wildcard
+    Editing menu items would be a bonus feature. This will require restaurants to have their own restaurant account. 
+    For this project, I will focus on the user making reservations first.
+
 
 
 
