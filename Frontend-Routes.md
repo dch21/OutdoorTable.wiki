@@ -1,12 +1,19 @@
 ### Frontend Routes
 
-The components are organized as follows:
+Components are organized in the following manner:
 
 * Root
   * App
     * NavBar
+      * /login
+        * LoginComponent
+      * /signup
+        * SignupComponent
     * (main component)
     * Footer
             
-
 The following routes, defined in App, will render components between NavBar and Footer.
+
+* /
+  * Splash
+
