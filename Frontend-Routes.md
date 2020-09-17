@@ -55,6 +55,6 @@ The following routes, defined in App, will render components between NavBar and 
   * ReviewForm
 
 * /reviews/:id/edit  
-  * EditRevuewForm
+  * EditReviewForm
 
 
