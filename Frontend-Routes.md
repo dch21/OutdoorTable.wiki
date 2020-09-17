@@ -16,4 +16,20 @@ The following routes, defined in App, will render components between NavBar and 
 
 * /
   * Splash
+    * ReservationForm
+    * BookTablePanel
+
+* /index
+  * RestaurantIndex
+    * RestaurantIndexItem
+
+* /restaurant/:id
+  * RestaurantComponent
+    * ReservationForm
+    * RestaurantInfo
+    * RestaurantInfoSidebar
+    * Map
+    * Menu 
+    * Reviews
+    * Favorite
 
