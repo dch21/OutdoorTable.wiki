@@ -23,13 +23,38 @@ The following routes, defined in App, will render components between NavBar and 
   * RestaurantIndex
     * RestaurantIndexItem
 
-* /restaurant/:id
+* /restaurants/:id
   * RestaurantComponent
     * ReservationForm
-    * RestaurantInfo
+    * RestaurantOverview
     * RestaurantInfoSidebar
     * Map
+    * Photos
     * Menu 
     * Reviews
     * Favorite
+
+* /reservations/:id/new
+  * ReservationForm
+
+* /reservations/:id/edit  
+  * EditReservationForm
+
+* /users/:id
+  * ProfileComponent
+    * ReservationsIndex
+      * ReservationIndexItem
+    * FavoritesIndex
+      * FavoritesIndexItem
+
+* /users/:id/reservations
+  * ReservationsIndex
+    * ReservationIndexItem
+
+* /reviews/:id/new
+  * ReviewForm
+
+* /reviews/:id/edit  
+  * EditRevuewForm
+
 
