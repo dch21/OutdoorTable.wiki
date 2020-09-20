@@ -27,8 +27,9 @@
 | hours          | string    | not null              |
 | dining_style   | string    | not null              |
 | payment        | string    | not null              |
-| public_transit | string    | not null              |
-| dress_code     | string    | not null              |
+| public_transit | string    |                       |
+| parking_details | string    |                       |
+| dress_code     | string    |                       |
 | address        | text      | not null              |
 | phone_num      | string    | not null, indexed     |
 | neighborhood   | string    | not null              |
