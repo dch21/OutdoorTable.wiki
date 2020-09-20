@@ -9,7 +9,7 @@ OutdoorTable, an Open Table clone, is a web application that allows users to mak
 
 3. Search restaurants (09/25/2020, 2 days)
 
-   * Users can search for restaurants based on cuisine, name, price range, location and other parameters. 
+   * Users can search for restaurants based on cuisine, name, price range, location, open/closing and other parameters. 
    * Incorporate Google Maps API to show location of the restaurant. 
 
 4. Reservations (09/27/2020, 2 days)
