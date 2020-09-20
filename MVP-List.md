@@ -19,8 +19,8 @@ OutdoorTable, an Open Table clone, is a web application that allows users to mak
 
 5. Ratings/reviews (09/29/2020, 2 days)
 
-   * Users can post a review and give ratings only after their reservation and dining experience. Users cannot rate restaurants that they have not been to. Reviews cannot be edited to preserve the integrity of the reviewing process. Users would have the functionality to comment on a review as a follow-up if a restaurant reached out to an user about a review. (Bonus)
-   * Ratings and Reviews are incorporated into each restaurant's view page. There will be overall ratings averaged from the ratings from Users. Each review will show the ratings and review from each individual reviewer. All reviews will be displayed on the restaurant's show page.
+   * Users can post a review and give ratings only after their reservation and dining experience. Users cannot rate restaurants that they have not been to. Reviews cannot be edited to preserve the integrity of the reviewing process. Users would have the functionality to comment on a review as a follow-up if a restaurant reached out to them about a review. (Bonus)
+   * Ratings and Reviews are incorporated into each restaurant's show page. There will be overall ratings averaged from the ratings of reviewers. Each review will show the ratings and review from each individual reviewer. All reviews will be displayed on the restaurant's show page.
 
 6. Favorites (10/01/2020, 2 days)
 
