@@ -25,6 +25,7 @@
 | name           | string    | not null, indexed     |
 | description    | text      | not null              |
 | hours          | string    | not null              |
+| hours          | string    | not null              |
 | dining_style   | string    |                       |
 | payment        | string    | not null              |
 | public_transit | string    |                       |
@@ -93,6 +94,19 @@
 | dish            | string    | not null                       |
 | description     | text      | not null                       |
 | price           | integer   | not null                       |
+| restaurant_id   | integer   | not null, indexed, foreign key |
+| created_at      | datetime  | not null                       |
+| updated_at      | datetime  | not null                       |
+
+* index on restaurant_id, references _restaurants_ 
+
+## hours
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| id              | integer   | not null, primary key          |
+| day_of_week     | string    | not null                       |
+| opening_time    | time      | not null                       |
+| closing_time    | time      | not null                       |
 | restaurant_id   | integer   | not null, indexed, foreign key |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
