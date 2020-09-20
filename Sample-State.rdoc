@@ -7,8 +7,15 @@
         name: "Taco Bell",
         overallRating: 4.6,
         description: "Not real tacos, but since you're here, you must be okay with that.",
-        hours: "12AM-12AM",
-        address: "123 Fake St",
+        hours: {Monday: 12am-12pm,
+               Tuesday: 12am-12pm,
+               Wednesday: 12am-12pm,
+               Thursday: 12am-12pm,
+               Friday: 12am-12pm,
+               Saturday: 12am-12pm,
+               }
+        address: "123 Fake St", 
+        gmapsPlaceId: "asdasdewfwefwefef32233"
         phoneNumber: "555-555-5555",
         diningStyle: "fast food",
         payment: ["AMEX," "Discover", "MasterCard", "Visa"],
@@ -16,7 +23,8 @@
         diningStyle: "fast food",
         cuisine: "Mexican-American",
         publicTransit: "A,C,E", 
-        dressCode: "Casual"
+        dressCode: "Casual",
+        menuItems: [4, 5, 6]
       },
     },
     users: {
@@ -44,7 +52,8 @@
         ambienceRating: 4,
         overallRating: 4,
         reviewerId: 7,
-        restaurantId: 1
+        restaurantId: 1,
+        createdAt: Fri, 18 Sep 2020 00:25:11
       }
     },
     reservations: {
@@ -56,14 +65,7 @@
         restaurantId: 1
       }
     },
-   favorites: {
-      3: {
-        id: 3,
-        userId: 1,
-        restaurantId: 1
-      }
-    },
-   menu: {
+   menuItems: {
       4: {
         id: 4,
         dish: "soft shell taco",
@@ -88,7 +90,7 @@
     }
   },
   ui: {
-    signedIn: true/false
+    modal: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
