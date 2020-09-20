@@ -25,7 +25,7 @@
 | name           | string    | not null, indexed     |
 | description    | text      | not null              |
 | hours          | string    | not null              |
-| dining_style   | string    | not null              |
+| dining_style   | string    |                       |
 | payment        | string    | not null              |
 | public_transit | string    |                       |
 | parking_details | string    |                       |
@@ -35,7 +35,7 @@
 | neighborhood   | string    | not null              |
 | cuisine        | string    | not null              |
 | price_range    | string    | not null              |
-| capacity.      | integer   | not null              |
+| capacity       | integer   | not null              |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
 
@@ -46,7 +46,7 @@
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
-| review          | text      | not null                       |
+| body.           | text      | not null                       |
 | food_rating     | integer   | not null                       |
 | service_rating  | integer   | not null                       |
 | ambience_rating | integer   | not null                       |
@@ -63,9 +63,7 @@
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
-| date            | text      | not null                       |
-| time            | time      | not null                       |
-| duration        | integer   | not null                       |
+| date_time       | datetime  | not null                       |
 | notes           | text      | not null                       |
 | party_size      | integer   | not null                       |
 | restaurant_id   | integer   | not null, indexed, foreign key |
