@@ -5,10 +5,6 @@ Components are organized in the following manner:
 * Root
   * App
     * NavBar
-      * /login
-        * LoginComponent
-      * /signup
-        * SignupComponent
     * (main component)
     * Footer
             
