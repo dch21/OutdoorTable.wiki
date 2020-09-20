@@ -90,7 +90,10 @@
     }
   },
   ui: {
-    modal: true/false
+    modal: { 
+     login: false,
+     signup: false
+     }
   },
   errors: {
     login: ["Incorrect username/password combination"],
