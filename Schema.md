@@ -88,7 +88,7 @@
 * index on restaurant_id, references _restaurants_ 
 * index on user_id, references _users_ 
 
-## menu
+## menu_items
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
