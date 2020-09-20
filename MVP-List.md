@@ -7,21 +7,20 @@ OutdoorTable, an Open Table clone, is a web application that allows users to mak
    * Users can use a demo login to try the site.
    * Users can't use certain features (making reservations, saving favorites, giving ratings) without logging in.
 
-3. Create and search restaurants (09/25/2020, 2 days)
+3. Search restaurants (09/25/2020, 2 days)
 
-   * Create restaurant view pages using information in Postgres database. 
+   * Users can search for restaurants based on cuisine, name, price range, location and other parameters. 
    * Incorporate Google Maps API to show location of the restaurant. 
-   * Users can search for restaurants based on cuisine, name, price range, and location. 
 
 4. Reservations (09/27/2020, 2 days)
 
-   * Logged in users can make, cancel, or change reservations. 
-   * Keep track of reservations using information in Postgres database. 
+   * Logged in users can make, cancel, or change reservations on their User Show page. 
+   * If user has an existing reservation on an restaurant show page, there will be a link to edit/change/ cancel their reservation. 
 
 5. Ratings/reviews (09/29/2020, 2 days)
 
-   * Users can post a review and give ratings after their dining experience.
-   * This information is incorporated into each restaurant's view page. 
+   * Users can post a review and give ratings only after their reservation and dining experience. Users cannot rate restaurants that they have not been to. Reviews cannot be edited to preserve the integrity of the reviewing process. Users would have the functionality to comment on a review as a follow-up if a restaurant reached out to an user about a review. (Bonus)
+   * Ratings and Reviews are incorporated into each restaurant's view page. 
 
 6. Favorites (10/01/2020, 2 days)
 
@@ -29,3 +28,8 @@ OutdoorTable, an Open Table clone, is a web application that allows users to mak
    * Restaurant page indicates whether the restaurant has been saved. 
 
 7. Production README (10/02/2020, 1 day)
+
+8. Bonus: 
+
+  * Restaurant Creation Form: Restaurant Owners can submit a form for their restaurant to be listed on OpenTable.
+  * Users can add comments on existing reviews. 
