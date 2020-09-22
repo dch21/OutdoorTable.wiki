@@ -90,11 +90,8 @@
     }
   },
   ui: {
-    modal: { 
-     login: false,
-     signup: false
-     }
-  },
+    modal: null
+    }
   errors: {
     login: ["Incorrect username/password combination"],
     reservation: ["Must include time of reservation", "Must indicate party size"]
