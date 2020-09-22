@@ -8,7 +8,7 @@
 | first_name      | string    | not null                  |
 | last_name       | string    | not null                  |
 | location        | string    | not null                  |
-| phone_num       | string    | not null, indexed         |
+| phone_num       | string    | indexed         |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, unique, indexed |
 | created_at      | datetime  | not null                  |
