@@ -24,8 +24,6 @@
 | id             | integer   | not null, primary key |
 | name           | string    | not null, indexed     |
 | description    | text      | not null              |
-| hours          | string    | not null              |
-| hours          | string    | not null              |
 | dining_style   | string    |                       |
 | payment        | string    | not null              |
 | public_transit | string    |                       |
