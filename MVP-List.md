@@ -7,8 +7,9 @@ OutdoorTable, an Open Table clone, is a web application that allows users to mak
    * Users can use a demo login to try the site.
    * Users can't use certain features (making reservations, saving favorites, giving ratings) without logging in.
 
-3. Search restaurants (09/25/2020, 2 days)
+3. Restaurants show page (09/25/2020, 2 days)
 
+   * Restaurant show page contains information, reviews, and reservation forms. 
    * Users can search for restaurants based on cuisine, name, price range, location, open/closing and other parameters. 
    * Incorporate Google Maps API to show location of the restaurant. 
 
