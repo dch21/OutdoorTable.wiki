@@ -41,12 +41,6 @@
     POST /api/favorites - creates a favorite 
     DELETE /api/favorites/:id - remove a favorite (PATCH not needed since you can't edit something that is designated as favorite. It's either a favorite or not.)
 
-### menu                                                       
-
-    GET /api/restaurants/:id/menus - returns all menu items for restaurant indicated by wildcard
-    Editing menu items would be a bonus feature. This will require restaurants to have their own restaurant account which would also be a bonus feature. 
-    For this project, I will focus on users making reservations first.
-
 
 
 
