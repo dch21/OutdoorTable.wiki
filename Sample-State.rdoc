@@ -3,41 +3,41 @@
   entities: {
     restaurants: {
       1: {
-        address: "454 Van Brunt St, Brooklyn, NY 11231"
-        capacity: 35
-        cuisine: "BBQ"
-        description: "Texas style smokehouse serving BBQ brisket, ribs, sausages, pulled pork and other meats in a rusting dining hall."
-        dining_style: "Casual"
-        dress_code: "Casual"
-        hours: "Tue-Sun: 12:00 pm - 8:00 pm"
-        id: 1
-        lat: 40.67507
-        lng: -74.016116
-        name: "Hometown Bar-B-Que"
-        neighborhood: "Red Hook"
-        parking_details: "Street"
-        payment: "Cash, AMEX, VISA, MASTERCARD"
-        phone_num: "347-294-4644"
-        price_range: "$10-$25"
-        public_transit: "B61"
-        website: "https://hometownbbq.com/"
+        address: "454 Van Brunt St, Brooklyn, NY 11231",
+        capacity: 35,
+        cuisine: "BBQ",
+        description: "Texas style smokehouse serving BBQ brisket, ribs, sausages, pulled pork and other meats in a rusting dining hall.",
+        dining_style: "Casual",
+        dress_code: "Casual",
+        hours: "Tue-Sun: 12:00 pm - 8:00 pm",
+        id: 1,
+        lat: 40.67507,
+        lng: -74.016116,
+        name: "Hometown Bar-B-Que",
+        neighborhood: "Red Hook",
+        parking_details: "Street",
+        payment: "Cash, AMEX, VISA, MASTERCARD",
+        phone_num: "347-294-4644",
+        price_range: "$10-$25",
+        public_transit: "B61",
+        website: "https://hometownbbq.com/",
       },
     },
     users: {
-      1: {
-        id: 1,
-        firstName: "John",
-        reviews: [],
-        reservations: [5, 9],
-        favorites: [1, 3, 10],       
-      },
-      7: {
-        id: 7,
-        firstName: "Joyce",
-        reviews: [1],
-        reservations: [],
-        favorites: [], 
+      2: {
+        email: "mc@test.com",
+        first_name: "Mitch",
+        id: 2,
+        last_name: "Cummings",
+       location: "Brooklyn"
       }
+      16: {
+        email: "bb@test.com",
+        first_name: "Buckie",
+        id: 16,
+        last_name: "Beeves",
+       location: "Manhattan"       
+      },
     },
     reviews: {
       1: {
@@ -57,15 +57,25 @@
       5: {
         id: 5,
         notes: "",
+        time: "7:00PM",
+        email: "demo@gmail.com",
+        phone-number: "555-555-5555",
         partySize: 1,
         userId: 1,
         restaurantId: 1
       }
     },
+    searchResults: { 
+      1: {...}, 
+      2: {...}, 
+      3: {...}
+      }
+    },
     aggregates: [3, "4.3", "4.7", "3.0", "3.3", "2.3", 1, 2, 0, 0, 0, 0]
   },
   ui: {
-    modal: null
+    modal: null, 
+    filters: {price:[], boro: [], cuisine: []}
     }
   errors: {
     login: ["Incorrect username/password combination"],
