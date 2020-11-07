@@ -50,8 +50,10 @@
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
-| body.           | text      | not null                       |
+| review_body           | text      | not null                       |
+| private_note           | text      |                        |
 | food_rating     | integer   | not null                       |
+| noise_level     | integer   | not null                       |
 | service_rating  | integer   | not null                       |
 | ambience_rating | integer   | not null                       |
 | overall_rating  | integer   | not null                       |
@@ -67,8 +69,12 @@
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
-| date_time       | datetime  | not null                       |
-| notes           | text      | not null                       |
+| time       | string  | not null                       |
+| date       | string  | not null                       |
+| phone_number       | string  | not null                       |
+| email       | string  | not null                       |
+| occasion       | time  |                       |
+| notes           | text      |                       |
 | party_size      | integer   | not null                       |
 | restaurant_id   | integer   | not null, indexed, foreign key |
 | user_id         | integer   | not null, indexed, foreign key |
