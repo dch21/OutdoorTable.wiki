@@ -15,9 +15,11 @@ The following routes, defined in App, will render components between NavBar and 
     * SearchForm
     * ReservationForm
     * RestaurantCarousel
+    * AvailableLocations
 
-* /index/search
+* /search
   * SearchForm
+  * SearchMap
   * ReservationForm
   * RestaurantIndex
     * RestaurantIndexItem
@@ -32,13 +34,13 @@ The following routes, defined in App, will render components between NavBar and 
     * Photos
     * Menu 
     * Reviews
-      * ReviewsHeader
+      * ReviewsAggregates
       * ReviewsIndex
         * ReviewsItem
     * Favorite
 
-* /restaurants/:id/reservation
-  * ReservationForm
+* /restaurants/comfirmation
+  * ReservationComfirmationForm
 
 * /reservations/:id/edit  
   * EditReservationForm
@@ -57,10 +59,6 @@ The following routes, defined in App, will render components between NavBar and 
   * ReservationsIndex
     * ReservationIndexItem
 
-* /reviews/:id/new
+* /reviews/:create
   * ReviewForm
-
-* /reviews/:id/edit  
-  * EditReviewForm
-
 
