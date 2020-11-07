@@ -3,28 +3,24 @@
   entities: {
     restaurants: {
       1: {
-        id: 1,
-        name: "Taco Bell",
-        overallRating: 4.6,
-        description: "Not real tacos, but since you're here, you must be okay with that.",
-        hours: {Monday: 12am-12pm,
-               Tuesday: 12am-12pm,
-               Wednesday: 12am-12pm,
-               Thursday: 12am-12pm,
-               Friday: 12am-12pm,
-               Saturday: 12am-12pm,
-               }
-        address: "123 Fake St", 
-        gmapsPlaceId: "asdasdewfwefwefef32233"
-        phoneNumber: "555-555-5555",
-        diningStyle: "fast food",
-        payment: ["AMEX," "Discover", "MasterCard", "Visa"],
-        priceRange: "Under $10",
-        diningStyle: "fast food",
-        cuisine: "Mexican-American",
-        publicTransit: "A,C,E", 
-        dressCode: "Casual",
-        menuItems: [4, 5, 6]
+        address: "454 Van Brunt St, Brooklyn, NY 11231"
+        capacity: 35
+        cuisine: "BBQ"
+        description: "Texas style smokehouse serving BBQ brisket, ribs, sausages, pulled pork and other meats in a rusting dining hall."
+        dining_style: "Casual"
+        dress_code: "Casual"
+        hours: "Tue-Sun: 12:00 pm - 8:00 pm"
+        id: 1
+        lat: 40.67507
+        lng: -74.016116
+        name: "Hometown Bar-B-Que"
+        neighborhood: "Red Hook"
+        parking_details: "Street"
+        payment: "Cash, AMEX, VISA, MASTERCARD"
+        phone_num: "347-294-4644"
+        price_range: "$10-$25"
+        public_transit: "B61"
+        website: "https://hometownbbq.com/"
       },
     },
     users: {
@@ -50,6 +46,7 @@
         foodRating: 4,
         serviceRating: 4,
         ambienceRating: 4,
+        noiseLevel: 2
         overallRating: 4,
         reviewerId: 7,
         restaurantId: 1,
@@ -65,29 +62,7 @@
         restaurantId: 1
       }
     },
-   menuItems: {
-      4: {
-        id: 4,
-        dish: "soft shell taco",
-        description: "ground beef, shredded cheese, soft shell tortilla",
-        price: 0.99,
-        restaurantId: 1
-      }
-      5: {
-        id: 5,
-        dish: "hard shell taco",
-        description: "ground beef, shredded cheese, hard shell",
-        price: 0.99,
-        restaurantId: 1
-      }
-      6: {
-        id: 6,
-        dish: "Doritos shell taco",
-        description: "ground beef, shredded cheese, Doritos tortilla",
-        price: 1.99,
-        restaurantId: 1
-      }
-    }
+    aggregates: [3, "4.3", "4.7", "3.0", "3.3", "2.3", 1, 2, 0, 0, 0, 0]
   },
   ui: {
     modal: null
