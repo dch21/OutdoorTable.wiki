@@ -15,8 +15,8 @@ OutdoorTable, an Open Table clone, is a web application that allows users to mak
 
 4. Reservations (09/27/2020, 2 days)
 
-   * Logged in users can make, cancel, or change reservations on their User Show page. 
-   * If user has an existing reservation on an restaurant show page, there will be a link to edit/change/ cancel their reservation. 
+   * Logged in users can modify their existing reservations on the restaurant show page.
+   * They can also see past reservations and leave a review for a restaurant. 
 
 5. Ratings/reviews (09/29/2020, 2 days)
 
@@ -25,7 +25,7 @@ OutdoorTable, an Open Table clone, is a web application that allows users to mak
 
 6. Favorites (10/01/2020, 2 days)
 
-   * Users can save/unsave restaurants. They will appear in their user dashboard.
+   * Users can save/unsave restaurants. They will appear in their user page.
    * Restaurant page indicates whether the restaurant has been saved. 
 
 7. Production README (10/02/2020, 1 day)
