@@ -30,12 +30,16 @@
 | parking_details | string    |                       |
 | dress_code     | string    |                       |
 | address        | text      | not null              |
-| gmaps_place_id        | string      | not null              |
+| lat        | float      | not null              |
+| lng        | float      | not null              |
 | phone_num      | string    | not null, indexed     |
 | neighborhood   | string    | not null              |
 | cuisine        | string    | not null              |
 | price_range    | string    | not null              |
 | capacity       | integer   | not null              |
+| boro        | string    |             |
+| hours        | string    | not null              |
+| website        | string    | not null              |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
 
